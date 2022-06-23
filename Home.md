@@ -2,7 +2,7 @@
 
 > *Airbnb clone*
 
-### 'Fairbnb' is a place for users to discover awesome bed and breakfast spots posted by others. Checkout the fair booking prices and plan your next stay. *Design inspired by Airbnb.* 
+- 'Fairbnb' is a place for users to discover awesome bed and breakfast spots posted by others. Checkout the fair booking prices and plan your next stay. *Design inspired by Airbnb.* 
 
 ## [Database Schema](https://github.com/brandonflores647/Fairbnb/wiki/Database-Schema)
 - Schema of the PostgreSQL database
