@@ -7,7 +7,7 @@
 ## [Database Schema](https://github.com/brandonflores647/Fairbnb/wiki/Database-Schema)
 - Schema of the PostgreSQL database
 
-## [Feature List](https://github.com/brandonflores647/Fairbnb/wiki/Database-Schema)
+## [Feature List](https://github.com/brandonflores647/Fairbnb/wiki/Features)
 - List of features needed for Fairbnb's minimum viable product, MVP
 
 ## [Front End Routes](https://github.com/brandonflores647/Fairbnb/wiki/Front-End-Routes)
