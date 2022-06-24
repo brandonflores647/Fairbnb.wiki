@@ -10,7 +10,7 @@
 | created_at      | timestamp    | not null       |
 | updated_at      | timestamp    | not null       |
 
-## ``Booking's``
+## ``Bookings``
 | Column Name | Data Type | Details        |
 |-------------|-----------|----------------|
 | id          | integer   | (PK), not null |
