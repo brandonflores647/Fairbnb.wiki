@@ -16,5 +16,8 @@
 ## [API Routes](https://github.com/brandonflores647/Fairbnb/wiki/API-Routes)
 - Routes that return JSON information used by the front end to access our backend
 
+## [React Components](https://github.com/brandonflores647/Fairbnb/wiki/React-Components)
+- A list of components used throughout the site
+
 ## [State Shape](https://github.com/brandonflores647/Fairbnb/wiki/State-Shape)
 - Example Redux shape of state used for this project.
